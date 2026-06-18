@@ -1,0 +1,26 @@
+import properties from '../data/properties';
+import PropertyCard from './PropertyCard';
+
+export default function FeaturedProperties({ onSave, savedIds }) {
+  const featured = properties.filter(p => p.featured);
+  return (
+    <section className="py-5 bg-light">
+      <div className="container">
+        <div className="d-flex justify-content-between align-items-center mb-4">
+          <div>
+            <h2 className="fw-bold">⭐ Featured Properties</h2>
+            <p className="text-muted">Handpicked for you</p>
+          </div>
+          <a href="#" className="text-primary fw-semibold">View All <i className="bi bi-arrow-right ms-1"></i></a>
+        </div>
+        <div className="row g-4">
+          {featured.map(p => (
+            <div className="col-md-6 col-lg-3" key={p.id}>
+              <PropertyCard property={p} onSave={onSave} saved={savedIds?.includes(p.id)} />
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
