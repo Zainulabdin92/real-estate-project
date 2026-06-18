@@ -1,11 +1,11 @@
 export default function Footer() {
   return (
-    <footer className="footer mt-5 pt-5 pb-3">
+    <footer className="footer">
       <div className="container">
         <div className="row g-4">
           <div className="col-lg-4">
             <h5><i className="bi bi-building me-2" style={{ color: '#2563eb' }}></i> DreamHome</h5>
-            <p>Your trusted partner for buying, selling, and renting properties across Pakistan.</p>
+            <p>Find Your Dream Property</p>
             <div className="social">
               <a href="#"><i className="bi bi-facebook"></i></a>
               <a href="#"><i className="bi bi-twitter-x"></i></a>
@@ -17,7 +17,9 @@ export default function Footer() {
             <h5>Quick Links</h5>
             <a href="#">Home</a>
             <a href="#">Properties</a>
-            <a href="#">Contact</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
           </div>
           <div className="col-lg-3">
             <h5>Contact Information</h5>
@@ -27,10 +29,10 @@ export default function Footer() {
           </div>
           <div className="col-lg-3">
             <h5>Newsletter</h5>
-            <p>Subscribe to the latest property updates and news.</p>
-            <div className="input-group">
-              <input type="email" className="form-control" placeholder="Your email" />
-              <button className="btn btn-primary">Subscribe</button>
+            <p>Subscribe to get the latest property updates and news.</p>
+            <div className="newsletter-input">
+              <input type="email" placeholder="Enter your email" />
+              <button>Subscribe</button>
             </div>
           </div>
         </div>

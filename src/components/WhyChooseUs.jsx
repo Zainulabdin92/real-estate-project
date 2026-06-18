@@ -9,15 +9,15 @@ export default function WhyChooseUs() {
     <section className="py-5">
       <div className="container">
         <div className="text-center mb-5">
-          <h2 className="fw-bold">Why Choose Us</h2>
-          <p className="text-muted">We make real estate simple</p>
+          <h2 className="section-title">Why Choose Us</h2>
+          <p className="section-subtitle">We make real estate simple</p>
         </div>
         <div className="row g-4">
           {items.map((item, i) => (
             <div className="col-md-4" key={i}>
               <div className="why-card">
                 <div className="icon"><i className={item.icon}></i></div>
-                <h6 className="fw-bold mt-2">{item.label}</h6>
+                <h6>{item.label}</h6>
                 <p className="text-muted small mb-0">{item.desc}</p>
               </div>
             </div>
